@@ -1,0 +1,17 @@
+# Welcome to the UoGACE wiki!
+For our Final Year Project (FYP), it has been decided to create a functioning 'Space Exploration & Base'. The idea is to have 2 home bases, 'A' and 'B'. These bases are identical to each other but they are in physically separate locations. Their function is to obtain and hold foreign objects and if one base has over an 'x' amount of objects they must reduce their load to another base.
+
+Here you will find all you need to understand and even recreate our project.
+
+## Contents
+### Equipment Used
+A full list of all hardware used is here plus any details relating to the hardware.
+
+### Files Needed
+You can find all the files on this GitHub page but you download them in nifty little packages here - with instructions!
+
+### Dependancies
+Some of functionality here depends on a certain branch or piece of hardware working in tandem with another. Here you will find any part of this project that overlaps with another section and how to make sure it works
+
+### FAQs
+Any commonly asked Questions will be here and will be updated constantly with answers from anyone of the developers!
