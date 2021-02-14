@@ -4,7 +4,7 @@ For our Final Year Project (FYP), it has been decided to create a functioning 'S
 Here you will find all you need to understand and even recreate our project.
 
 ## Contents
-### Equipment Used
+### [Equipment Used](https://github.com/da5905p/UoGACE/wiki/Equipment-Used)
 A full list of all hardware used is here plus any details relating to the hardware.
 
 ### Files Needed
