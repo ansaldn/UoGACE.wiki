@@ -7,11 +7,11 @@ Here you will find all you need to understand and even recreate our project.
 ### [Equipment Used](https://github.com/da5905p/UoGACE/wiki/Equipment-Used)
 A full list of all hardware used is here plus any details relating to the hardware.
 
-### Files Needed
+### [Files Needed](https://github.com/da5905p/UoGACE/wiki/Files-Needed)
 You can find all the files on this GitHub page but you download them in nifty little packages here - with instructions!
 
-### Dependancies
+### [Dependancies](https://github.com/da5905p/UoGACE/wiki/Dependancies)
 Some of functionality here depends on a certain branch or piece of hardware working in tandem with another. Here you will find any part of this project that overlaps with another section and how to make sure it works
 
-### FAQs
+### [FAQs](https://github.com/da5905p/UoGACE/wiki/FAQs)
 Any commonly asked Questions will be here and will be updated constantly with answers from anyone of the developers!
