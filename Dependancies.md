@@ -1,0 +1,1 @@
+For example the Base team is dependant on the visual team because... and vice versa
