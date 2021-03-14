@@ -15,3 +15,14 @@ Some of functionality here depends on a certain branch or piece of hardware work
 
 ### [FAQs](https://github.com/da5905p/UoGACE/wiki/FAQs)
 Any commonly asked Questions will be here and will be updated constantly with answers from anyone of the developers!
+
+
+If you want to install GitHub on your raspberry pi. Enter this command into the terminal.
+```bash
+sudo get install git -y
+
+```
+After installing Git run this command for the Network.
+```bash
+git clone GitHub.com/da5905p/UoGACE/Network
+```
