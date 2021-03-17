@@ -35,4 +35,6 @@ All Quick Installation scripts are easily accessible within the main branch and 
 ```bash
 bash '--branchname--QI.sh'
 ```
-where '--branchname--' is the branch in lowercase followed by the letters 'QI' finalised with the file type '.sh'
+where '--branchname--' is the branch in lowercase followed by the letters 'QI' finalised with the file type '.sh'.
+
+Please see [Dependancies](https://github.com/da5905p/UoGACE/wiki/Dependancies) to give you an in depth view of what scripts should be ran on which nodes. If you're not confident in doing so or would prefer a simpler method, you can install all packages on every Pi in use and the code will do the rest.
