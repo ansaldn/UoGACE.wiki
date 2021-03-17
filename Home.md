@@ -16,8 +16,9 @@ Some of functionality here depends on a certain branch or piece of hardware work
 ### [FAQs](https://github.com/da5905p/UoGACE/wiki/FAQs)
 Any commonly asked Questions will be here and will be updated constantly with answers from anyone of the developers!
 
+## Quick Installation
 
-If you want to install GitHub on your raspberry pi. Enter this command into the terminal.
+As the backbone for this project, you will need to install git on all Pis used. To do so, copy this command into the terminal for each Pi.
 ```bash
 sudo get install git -y
 
