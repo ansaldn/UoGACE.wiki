@@ -27,3 +27,12 @@ After installing Git run this command for the Network.
 ```bash
 git clone GitHub.com/da5905p/UoGACE/Network
 ```
+
+For easy access, all branches have Quick Installation files as a script, after cloning this branch, you can search for the relevant QI scripts to make the process easier.
+
+All Quick Installation scripts are easily accessible within the main branch and in the Quick Installation folder *OR* they can be found in each individual branch under their branch name followed by 'QI.sh' for example: 'networkQI.sh'. To run the scripts simply use the terminal, navigate to the correct directory and type:
+
+```bash
+bash '--branchname--QI.sh'
+```
+where '--branchname--' is the branch in lowercase followed by the letters 'QI' finalised with the file type '.sh'
